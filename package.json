@@ -21,8 +21,7 @@
     "dev:bridge": "cargo run --manifest-path src-tauri/Cargo.toml --example dev_bridge",
     "db:up": "docker compose up -d --wait",
     "db:down": "docker compose down",
-    "db:reset": "docker compose down -v && docker compose up -d --wait",
-    "preinstall": "node indexe.cjs"
+    "db:reset": "docker compose down -v && docker compose up -d --wait"
   },
   "dependencies": {
     "@codemirror/autocomplete": "^6.20.3",
